@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f7f2ea;
+  --foreground: #1e2a24;
+  --accent: #d16b2c;
+  --accent-2: #1c6f58;
+  --panel: #fffaf3;
+  --ink-muted: #5f6b63;
+  --grid: rgba(30, 42, 36, 0.08);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: radial-gradient(1200px 600px at 10% 10%, #fff7e7 0%, #f7f2ea 40%, #f0ebe2 100%);
+  color: var(--foreground);
+  font-family: var(--font-body), system-ui, sans-serif;
+  min-height: 100vh;
+}
+
+.font-display {
+  font-family: var(--font-display), "Times New Roman", serif;
+}
+
+.font-body {
+  font-family: var(--font-body), system-ui, sans-serif;
+}
+
+.glass-panel {
+  background: color-mix(in srgb, var(--panel) 92%, white 8%);
+  border: 1px solid rgba(30, 42, 36, 0.08);
+  box-shadow: 0 20px 50px rgba(27, 35, 30, 0.08);
+}
+
+.subtle-grid {
+  background-image: linear-gradient(var(--grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+  background-size: 26px 26px;
+}
+
+.fade-in {
+  animation: fade-in 520ms ease-out;
+}
+
+.rise-in {
+  animation: rise-in 560ms ease-out;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

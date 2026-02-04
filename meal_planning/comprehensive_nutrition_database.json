@@ -1,0 +1,1272 @@
+{
+  "proteinItems": [
+    {
+      "id": "paneer",
+      "name": "Paneer (Indian Cottage Cheese)",
+      "type": "protein",
+      "diet": "vegetarian",
+      "category": "dairy",
+      "nutrition": {
+        "raw": {
+          "quantity": "100g",
+          "protein": 25.4,
+          "fat": 29.8,
+          "carbs": 3.2,
+          "fiber": 0,
+          "calories": 369,
+          "calcium": 540
+        },
+        "cooked": {
+          "quantity": "100g",
+          "protein": 25.4,
+          "fat": 29.8,
+          "carbs": 3.2,
+          "fiber": 0,
+          "calories": 369,
+          "calcium": 540
+        }
+      },
+      "servingSize": "80-100g",
+      "allowedSlots": [
+        "BREAKFAST",
+        "LUNCH",
+        "EARLY_DINNER",
+        "MID_MEAL"
+      ],
+      "prep": "Light saute with minimal oil, crumble, or add to curries",
+      "prepMins": 10,
+      "tags": [
+        "dairy",
+        "high_protein",
+        "low_carb"
+      ],
+      "constraints": {
+        "maxPerDay": 200
+      }
+    },
+    {
+      "id": "tofu",
+      "name": "Tofu (Soya Paneer)",
+      "type": "protein",
+      "diet": "vegetarian",
+      "category": "soy",
+      "nutrition": {
+        "raw": {
+          "quantity": "100g",
+          "protein": 15.7,
+          "fat": 8.8,
+          "carbs": 1.6,
+          "fiber": 0.9,
+          "calories": 151,
+          "calcium": 350
+        },
+        "cooked": {
+          "quantity": "100g",
+          "protein": 15.7,
+          "fat": 8.8,
+          "carbs": 1.6,
+          "fiber": 0.9,
+          "calories": 151,
+          "calcium": 350
+        }
+      },
+      "servingSize": "120-150g",
+      "allowedSlots": [
+        "BREAKFAST",
+        "LUNCH",
+        "EARLY_DINNER"
+      ],
+      "prep": "Steam, stir-fry, or crumble with minimal oil",
+      "prepMins": 10,
+      "tags": [
+        "soy",
+        "high_protein",
+        "low_carb",
+        "low_calorie"
+      ],
+      "constraints": {}
+    },
+    {
+      "id": "soya_chunks",
+      "name": "Soya Chunks (Textured Vegetable Protein - TVP)",
+      "type": "protein",
+      "diet": "vegetarian",
+      "category": "soy",
+      "nutrition": {
+        "raw": {
+          "quantity": "100g (dry)",
+          "protein": 49.8,
+          "fat": 6.3,
+          "carbs": 11,
+          "fiber": 1.2,
+          "calories": 331,
+          "calcium": 240
+        },
+        "cooked": {
+          "quantity": "100g (rehydrated)",
+          "protein": 12.3,
+          "fat": 1.5,
+          "carbs": 2.7,
+          "fiber": 0.3,
+          "calories": 82,
+          "calcium": 60
+        }
+      },
+      "servingSize": "30-40g dry (yields ~100g cooked)",
+      "allowedSlots": [
+        "BREAKFAST",
+        "LUNCH",
+        "EARLY_DINNER"
+      ],
+      "prep": "Soak 30 mins in warm water, saute with spices and minimal oil",
+      "prepMins": 15,
+      "tags": [
+        "soy",
+        "high_protein",
+        "low_fat",
+        "low_calorie"
+      ],
+      "constraints": {}
+    },
+    {
+      "id": "moong_dal_whole",
+      "name": "Moong Dal Whole",
+      "type": "protein",
+      "diet": "vegetarian",
+      "category": "legume",
+      "nutrition": {
+        "raw": {
+          "quantity": "100g",
+          "protein": 24.2,
+          "fat": 1.3,
+          "carbs": 62.6,
+          "fiber": 15.4,
+          "calories": 347,
+          "calcium": 132
+        },
+        "cooked": {
+          "quantity": "100g",
+          "protein": 3.0,
+          "fat": 0.2,
+          "carbs": 7.8,
+          "fiber": 1.9,
+          "calories": 43,
+          "calcium": 16
+        }
+      },
+      "servingSize": "50-60g raw (yields ~150g cooked)",
+      "allowedSlots": [
+        "BREAKFAST",
+        "LUNCH",
+        "EARLY_DINNER"
+      ],
+      "prep": "Pressure cook 1 whistle, temper with jeera, turmeric, hing",
+      "prepMins": 15,
+      "tags": [
+        "legume",
+        "high_protein",
+        "high_fiber",
+        "budget_friendly"
+      ],
+      "constraints": {
+        "maxPerDay": 150
+      }
+    },
+    {
+      "id": "moong_dal_split",
+      "name": "Moong Dal Split (Moong Chilka)",
+      "type": "protein",
+      "diet": "vegetarian",
+      "category": "legume",
+      "nutrition": {
+        "raw": {
+          "quantity": "100g",
+          "protein": 25,
+          "fat": 0.3,
+          "carbs": 63.3,
+          "fiber": 8.1,
+          "calories": 348,
+          "calcium": 108
+        },
+        "cooked": {
+          "quantity": "100g",
+          "protein": 3.5,
+          "fat": 0.05,
+          "carbs": 8.8,
+          "fiber": 1.1,
+          "calories": 48,
+          "calcium": 15
+        }
+      },
+      "servingSize": "60-70g raw (yields ~170g cooked)",
+      "allowedSlots": [
+        "BREAKFAST",
+        "LUNCH"
+      ],
+      "prep": "Pressure cook with ginger-garlic, minimal oil tempering",
+      "prepMins": 12,
+      "tags": [
+        "legume",
+        "high_protein",
+        "easy_digest",
+        "budget_friendly"
+      ],
+      "constraints": {}
+    },
+    {
+      "id": "moong_sprouts",
+      "name": "Moong Bean Sprouts",
+      "type": "protein",
+      "diet": "vegetarian",
+      "category": "sprouts",
+      "nutrition": {
+        "raw": {
+          "quantity": "100g",
+          "protein": 3.04,
+          "fat": 0.18,
+          "carbs": 6.9,
+          "fiber": 1.8,
+          "calories": 30,
+          "calcium": 13
+        },
+        "cooked": {
+          "quantity": "100g (steamed)",
+          "protein": 3.5,
+          "fat": 0.2,
+          "carbs": 7.2,
+          "fiber": 1.9,
+          "calories": 35,
+          "calcium": 15
+        }
+      },
+      "servingSize": "100-150g",
+      "allowedSlots": [
+        "BREAKFAST",
+        "MID_MEAL",
+        "LUNCH"
+      ],
+      "prep": "Sprout at home (3 days), light stir-fry or raw in salads",
+      "prepMins": 5,
+      "tags": [
+        "sprouts",
+        "low_calorie",
+        "high_vitamin_c",
+        "raw_option"
+      ],
+      "constraints": {}
+    },
+    {
+      "id": "chickpeas",
+      "name": "Chickpeas (Kabuli Chana)",
+      "type": "protein",
+      "diet": "vegetarian",
+      "category": "legume",
+      "nutrition": {
+        "raw": {
+          "quantity": "100g",
+          "protein": 19.3,
+          "fat": 6.0,
+          "carbs": 60.5,
+          "fiber": 15,
+          "calories": 364,
+          "calcium": 150
+        },
+        "cooked": {
+          "quantity": "100g",
+          "protein": 8.9,
+          "fat": 2.6,
+          "carbs": 27.4,
+          "fiber": 6.9,
+          "calories": 164,
+          "calcium": 68
+        }
+      },
+      "servingSize": "60g raw (yields ~170g cooked)",
+      "allowedSlots": [
+        "BREAKFAST",
+        "LUNCH",
+        "EARLY_DINNER"
+      ],
+      "prep": "Soak 12h, pressure cook 2 whistles, temper with ginger-hing",
+      "prepMins": 20,
+      "tags": [
+        "legume",
+        "high_protein",
+        "high_fiber",
+        "versatile"
+      ],
+      "constraints": {
+        "maxPerDay": 150
+      }
+    },
+    {
+      "id": "masoor_dal_red",
+      "name": "Masoor Dal (Red Lentils - Split)",
+      "type": "protein",
+      "diet": "vegetarian",
+      "category": "legume",
+      "nutrition": {
+        "raw": {
+          "quantity": "100g",
+          "protein": 25.8,
+          "fat": 0.8,
+          "carbs": 63.4,
+          "fiber": 11.7,
+          "calories": 353,
+          "calcium": 89
+        },
+        "cooked": {
+          "quantity": "100g",
+          "protein": 9.0,
+          "fat": 0.3,
+          "carbs": 20,
+          "fiber": 3.7,
+          "calories": 116,
+          "calcium": 28
+        }
+      },
+      "servingSize": "60g raw (yields ~180g cooked)",
+      "allowedSlots": [
+        "BREAKFAST",
+        "LUNCH",
+        "EARLY_DINNER"
+      ],
+      "prep": "No soaking needed, pressure cook 2 whistles, temper with oil",
+      "prepMins": 12,
+      "tags": [
+        "legume",
+        "high_protein",
+        "easy_digest",
+        "quick_cook"
+      ],
+      "constraints": {}
+    },
+    {
+      "id": "rajma_red",
+      "name": "Rajma (Red Kidney Beans)",
+      "type": "protein",
+      "diet": "vegetarian",
+      "category": "legume",
+      "nutrition": {
+        "raw": {
+          "quantity": "100g",
+          "protein": 24.9,
+          "fat": 0.5,
+          "carbs": 60.1,
+          "fiber": 15.2,
+          "calories": 333,
+          "calcium": 143
+        },
+        "cooked": {
+          "quantity": "100g",
+          "protein": 8.7,
+          "fat": 0.2,
+          "carbs": 20.9,
+          "fiber": 5.3,
+          "calories": 116,
+          "calcium": 50
+        }
+      },
+      "servingSize": "60g raw (yields ~160g cooked)",
+      "allowedSlots": [
+        "LUNCH",
+        "EARLY_DINNER"
+      ],
+      "prep": "Soak 12h, slow cook with bay leaf, tomatoes optional",
+      "prepMins": 30,
+      "tags": [
+        "legume",
+        "high_protein",
+        "high_fiber",
+        "iron_rich"
+      ],
+      "constraints": {
+        "maxPerDay": 150
+      }
+    },
+    {
+      "id": "chana_dal",
+      "name": "Chana Dal (Split Bengal Gram)",
+      "type": "protein",
+      "diet": "vegetarian",
+      "category": "legume",
+      "nutrition": {
+        "raw": {
+          "quantity": "100g",
+          "protein": 22,
+          "fat": 1.7,
+          "carbs": 65,
+          "fiber": 8.2,
+          "calories": 370,
+          "calcium": 102
+        },
+        "cooked": {
+          "quantity": "100g",
+          "protein": 6.0,
+          "fat": 0.5,
+          "carbs": 17.7,
+          "fiber": 2.2,
+          "calories": 100,
+          "calcium": 28
+        }
+      },
+      "servingSize": "50-60g raw (yields ~140g cooked)",
+      "allowedSlots": [
+        "BREAKFAST",
+        "LUNCH"
+      ],
+      "prep": "Soak 1 hour, pressure cook 2 whistles, temper with garlic",
+      "prepMins": 15,
+      "tags": [
+        "legume",
+        "high_protein",
+        "sweet_nutty",
+        "budget_friendly"
+      ],
+      "constraints": {}
+    },
+    {
+      "id": "sprouted_chickpea",
+      "name": "Sprouted Chickpeas",
+      "type": "protein",
+      "diet": "vegetarian",
+      "category": "sprouts",
+      "nutrition": {
+        "raw": {
+          "quantity": "100g",
+          "protein": 9.0,
+          "fat": 2.5,
+          "carbs": 14.0,
+          "fiber": 3.5,
+          "calories": 102,
+          "calcium": 45
+        },
+        "cooked": {
+          "quantity": "100g (roasted)",
+          "protein": 10.5,
+          "fat": 4.0,
+          "carbs": 16.0,
+          "fiber": 4.0,
+          "calories": 130,
+          "calcium": 50
+        }
+      },
+      "servingSize": "80-100g",
+      "allowedSlots": [
+        "BREAKFAST",
+        "MID_MEAL",
+        "LUNCH"
+      ],
+      "prep": "Sprout chickpeas, roast or eat raw; high in enzymes",
+      "prepMins": 5,
+      "tags": [
+        "sprouts",
+        "high_protein",
+        "enzyme_rich",
+        "raw_option"
+      ],
+      "constraints": {}
+    },
+    {
+      "id": "moong_chilla",
+      "name": "Moong Dal Chilla (Base Mix)",
+      "type": "protein",
+      "diet": "vegetarian",
+      "category": "recipe_base",
+      "nutrition": {
+        "raw": {
+          "quantity": "100g (wet mix)",
+          "protein": 8.5,
+          "fat": 2.0,
+          "carbs": 18,
+          "fiber": 3.5,
+          "calories": 130,
+          "calcium": 40
+        },
+        "cooked": {
+          "quantity": "100g (cooked chilla)",
+          "protein": 8.5,
+          "fat": 3.5,
+          "carbs": 18,
+          "fiber": 3.5,
+          "calories": 145,
+          "calcium": 40
+        }
+      },
+      "servingSize": "50-80g (1-2 chillas, prepared from ~120g batter)",
+      "allowedSlots": [
+        "BREAKFAST",
+        "LUNCH"
+      ],
+      "prep": "Grind soaked moong dal with water, salt, spices; cook on griddle with minimal oil",
+      "prepMins": 20,
+      "tags": [
+        "recipe_base",
+        "high_protein",
+        "savory_breakfast"
+      ],
+      "constraints": {}
+    },
+    {
+      "id": "paneer_low_fat",
+      "name": "Low-Fat Paneer (Skimmed Milk)",
+      "type": "protein",
+      "diet": "vegetarian",
+      "category": "dairy",
+      "nutrition": {
+        "raw": {
+          "quantity": "100g",
+          "protein": 28.5,
+          "fat": 12,
+          "carbs": 4.2,
+          "fiber": 0,
+          "calories": 216,
+          "calcium": 680
+        },
+        "cooked": {
+          "quantity": "100g",
+          "protein": 28.5,
+          "fat": 12,
+          "carbs": 4.2,
+          "fiber": 0,
+          "calories": 216,
+          "calcium": 680
+        }
+      },
+      "servingSize": "80-100g",
+      "allowedSlots": [
+        "BREAKFAST",
+        "LUNCH",
+        "EARLY_DINNER"
+      ],
+      "prep": "Grill or light pan-fry with spices",
+      "prepMins": 8,
+      "tags": [
+        "dairy",
+        "high_protein",
+        "low_fat",
+        "low_calorie"
+      ],
+      "constraints": {}
+    },
+    {
+      "id": "cottage_cheese_fresh",
+      "name": "Fresh Cottage Cheese Preparation",
+      "type": "protein",
+      "diet": "vegetarian",
+      "category": "dairy",
+      "nutrition": {
+        "raw": {
+          "quantity": "100g",
+          "protein": 11,
+          "fat": 4.3,
+          "carbs": 3.7,
+          "fiber": 0,
+          "calories": 98,
+          "calcium": 83
+        },
+        "cooked": {
+          "quantity": "100g",
+          "protein": 11,
+          "fat": 4.3,
+          "carbs": 3.7,
+          "fiber": 0,
+          "calories": 98,
+          "calcium": 83
+        }
+      },
+      "servingSize": "100-120g",
+      "allowedSlots": [
+        "BREAKFAST",
+        "MID_MEAL"
+      ],
+      "prep": "Mix with fruits or eat plain with honey",
+      "prepMins": 2,
+      "tags": [
+        "dairy",
+        "high_protein",
+        "low_calorie",
+        "no_cook"
+      ],
+      "constraints": {}
+    },
+    {
+      "id": "tempeh",
+      "name": "Tempeh (Fermented Soy)",
+      "type": "protein",
+      "diet": "vegetarian",
+      "category": "soy",
+      "nutrition": {
+        "raw": {
+          "quantity": "100g",
+          "protein": 19.3,
+          "fat": 11.0,
+          "carbs": 9.4,
+          "fiber": 6.0,
+          "calories": 192,
+          "calcium": 111
+        },
+        "cooked": {
+          "quantity": "100g (steamed/fried)",
+          "protein": 19.3,
+          "fat": 13.5,
+          "carbs": 9.4,
+          "fiber": 6.0,
+          "calories": 212,
+          "calcium": 111
+        }
+      },
+      "servingSize": "100-120g",
+      "allowedSlots": [
+        "BREAKFAST",
+        "LUNCH",
+        "EARLY_DINNER"
+      ],
+      "prep": "Steam 10 mins, then pan-fry or grill with spices",
+      "prepMins": 15,
+      "tags": [
+        "soy",
+        "high_protein",
+        "fermented",
+        "nutty"
+      ],
+      "constraints": {}
+    },
+    {
+      "id": "greek_yogurt",
+      "name": "Greek Yogurt",
+      "type": "protein",
+      "diet": "vegetarian",
+      "category": "dairy",
+      "nutrition": {
+        "raw": {
+          "quantity": "100g",
+          "protein": 10.2,
+          "fat": 0.4,
+          "carbs": 3.3,
+          "fiber": 0,
+          "calories": 59,
+          "calcium": 121
+        },
+        "cooked": {
+          "quantity": "100g",
+          "protein": 10.2,
+          "fat": 0.4,
+          "carbs": 3.3,
+          "fiber": 0,
+          "calories": 59,
+          "calcium": 121
+        }
+      },
+      "servingSize": "150-200g",
+      "allowedSlots": [
+        "BREAKFAST",
+        "MID_MEAL"
+      ],
+      "prep": "Eat plain or mix with berries, honey, or granola",
+      "prepMins": 1,
+      "tags": [
+        "dairy",
+        "high_protein",
+        "low_carb",
+        "probiotic"
+      ],
+      "constraints": {}
+    },
+    {
+      "id": "whey_protein",
+      "name": "Whey Protein Powder",
+      "type": "protein",
+      "diet": "vegetarian",
+      "category": "supplement",
+      "nutrition": {
+        "raw": {
+          "quantity": "30g scoop",
+          "protein": 26,
+          "fat": 1.0,
+          "carbs": 1.5,
+          "fiber": 0,
+          "calories": 115,
+          "calcium": 200
+        },
+        "cooked": {
+          "quantity": "30g (mixed)",
+          "protein": 26,
+          "fat": 1.0,
+          "carbs": 1.5,
+          "fiber": 0,
+          "calories": 115,
+          "calcium": 200
+        }
+      },
+      "servingSize": "25-30g",
+      "allowedSlots": [
+        "POST_WORKOUT",
+        "MID_MEAL"
+      ],
+      "prep": "Mix with water, milk, or smoothie base",
+      "prepMins": 2,
+      "tags": [
+        "supplement",
+        "high_protein",
+        "fast_absorb",
+        "low_calorie"
+      ],
+      "constraints": {
+        "postWorkoutOnly": true
+      }
+    },
+    {
+      "id": "almond",
+      "name": "Almonds",
+      "type": "protein",
+      "diet": "vegetarian",
+      "category": "nuts",
+      "nutrition": {
+        "raw": {
+          "quantity": "100g",
+          "protein": 21.2,
+          "fat": 50.6,
+          "carbs": 21.5,
+          "fiber": 12.5,
+          "calories": 579,
+          "calcium": 264
+        },
+        "cooked": {
+          "quantity": "100g (roasted)",
+          "protein": 21.2,
+          "fat": 51.0,
+          "carbs": 22,
+          "fiber": 12.8,
+          "calories": 586,
+          "calcium": 270
+        }
+      },
+      "servingSize": "20-25g (about 23 almonds)",
+      "allowedSlots": [
+        "BREAKFAST",
+        "MID_MEAL"
+      ],
+      "prep": "Soak overnight, peel skin, eat raw or roast",
+      "prepMins": 2,
+      "tags": [
+        "nuts",
+        "high_protein",
+        "high_fiber",
+        "calcium_rich"
+      ],
+      "constraints": {
+        "maxPerDay": 30
+      }
+    }
+  ],
+  "nonVegProteinItems": [
+    {
+      "id": "chicken_breast",
+      "name": "Chicken Breast (Skinless)",
+      "type": "protein",
+      "diet": "nonvegetarian",
+      "category": "poultry",
+      "nutrition": {
+        "raw": {
+          "quantity": "100g",
+          "protein": 31.0,
+          "fat": 3.6,
+          "carbs": 0,
+          "fiber": 0,
+          "calories": 165,
+          "calcium": 15
+        },
+        "cooked": {
+          "quantity": "100g (boiled)",
+          "protein": 29.9,
+          "fat": 7.4,
+          "carbs": 0,
+          "fiber": 0,
+          "calories": 195,
+          "calcium": 14
+        }
+      },
+      "servingSize": "120-150g",
+      "allowedSlots": [
+        "BREAKFAST",
+        "LUNCH",
+        "EARLY_DINNER"
+      ],
+      "prep": "Grill, boil, or stir-fry with minimal oil and spices",
+      "prepMins": 15,
+      "tags": [
+        "poultry",
+        "high_protein",
+        "low_fat",
+        "lean"
+      ],
+      "constraints": {
+        "maxPerDay": 250
+      }
+    },
+    {
+      "id": "chicken_thigh",
+      "name": "Chicken Thigh (Skinless)",
+      "type": "protein",
+      "diet": "nonvegetarian",
+      "category": "poultry",
+      "nutrition": {
+        "raw": {
+          "quantity": "100g",
+          "protein": 25.2,
+          "fat": 13.6,
+          "carbs": 0,
+          "fiber": 0,
+          "calories": 210,
+          "calcium": 11
+        },
+        "cooked": {
+          "quantity": "100g (grilled)",
+          "protein": 26.0,
+          "fat": 15.5,
+          "carbs": 0,
+          "fiber": 0,
+          "calories": 230,
+          "calcium": 12
+        }
+      },
+      "servingSize": "100-120g",
+      "allowedSlots": [
+        "LUNCH",
+        "EARLY_DINNER"
+      ],
+      "prep": "Grill or slow cook with minimal oil",
+      "prepMins": 18,
+      "tags": [
+        "poultry",
+        "high_protein",
+        "iron_rich",
+        "flavorful"
+      ],
+      "constraints": {}
+    },
+    {
+      "id": "fish_white",
+      "name": "White Fish (Cod, Tilapia)",
+      "type": "protein",
+      "diet": "nonvegetarian",
+      "category": "seafood",
+      "nutrition": {
+        "raw": {
+          "quantity": "100g",
+          "protein": 18.0,
+          "fat": 0.7,
+          "carbs": 0,
+          "fiber": 0,
+          "calories": 82,
+          "calcium": 16
+        },
+        "cooked": {
+          "quantity": "100g (steamed)",
+          "protein": 20.0,
+          "fat": 1.3,
+          "carbs": 0,
+          "fiber": 0,
+          "calories": 100,
+          "calcium": 18
+        }
+      },
+      "servingSize": "120-150g",
+      "allowedSlots": [
+        "LUNCH",
+        "EARLY_DINNER"
+      ],
+      "prep": "Steam, bake, or poach with lemon and herbs",
+      "prepMins": 12,
+      "tags": [
+        "seafood",
+        "low_fat",
+        "low_calorie",
+        "iodine_rich"
+      ],
+      "constraints": {}
+    },
+    {
+      "id": "salmon",
+      "name": "Salmon",
+      "type": "protein",
+      "diet": "nonvegetarian",
+      "category": "seafood",
+      "nutrition": {
+        "raw": {
+          "quantity": "100g",
+          "protein": 25.0,
+          "fat": 13.1,
+          "carbs": 0,
+          "fiber": 0,
+          "calories": 206,
+          "calcium": 12
+        },
+        "cooked": {
+          "quantity": "100g (baked)",
+          "protein": 27.0,
+          "fat": 15.5,
+          "carbs": 0,
+          "fiber": 0,
+          "calories": 235,
+          "calcium": 13
+        }
+      },
+      "servingSize": "100-120g",
+      "allowedSlots": [
+        "LUNCH",
+        "EARLY_DINNER"
+      ],
+      "prep": "Bake, pan-sear, or grill with minimal oil",
+      "prepMins": 15,
+      "tags": [
+        "seafood",
+        "high_protein",
+        "omega3",
+        "premium"
+      ],
+      "constraints": {}
+    },
+    {
+      "id": "tuna_canned",
+      "name": "Tuna (Canned in water)",
+      "type": "protein",
+      "diet": "nonvegetarian",
+      "category": "seafood",
+      "nutrition": {
+        "raw": {
+          "quantity": "100g (drained)",
+          "protein": 29.9,
+          "fat": 0.5,
+          "carbs": 0,
+          "fiber": 0,
+          "calories": 132,
+          "calcium": 20
+        },
+        "cooked": {
+          "quantity": "100g",
+          "protein": 29.9,
+          "fat": 0.5,
+          "carbs": 0,
+          "fiber": 0,
+          "calories": 132,
+          "calcium": 20
+        }
+      },
+      "servingSize": "100-120g",
+      "allowedSlots": [
+        "LUNCH"
+      ],
+      "prep": "Mix with salads, make sandwiches or rice bowls",
+      "prepMins": 3,
+      "tags": [
+        "seafood",
+        "highest_protein",
+        "convenient",
+        "budget_friendly"
+      ],
+      "constraints": {}
+    },
+    {
+      "id": "prawns_shrimp",
+      "name": "Prawns / Shrimp",
+      "type": "protein",
+      "diet": "nonvegetarian",
+      "category": "seafood",
+      "nutrition": {
+        "raw": {
+          "quantity": "100g",
+          "protein": 24.0,
+          "fat": 0.3,
+          "carbs": 0.2,
+          "fiber": 0,
+          "calories": 99,
+          "calcium": 52
+        },
+        "cooked": {
+          "quantity": "100g (boiled)",
+          "protein": 24.0,
+          "fat": 0.5,
+          "carbs": 0.2,
+          "fiber": 0,
+          "calories": 100,
+          "calcium": 54
+        }
+      },
+      "servingSize": "120-150g",
+      "allowedSlots": [
+        "LUNCH",
+        "EARLY_DINNER"
+      ],
+      "prep": "Boil, grill, or stir-fry with minimal oil and spices",
+      "prepMins": 8,
+      "tags": [
+        "seafood",
+        "high_protein",
+        "low_fat",
+        "low_calorie"
+      ],
+      "constraints": {}
+    },
+    {
+      "id": "egg_whole",
+      "name": "Whole Eggs",
+      "type": "protein",
+      "diet": "nonvegetarian",
+      "category": "poultry",
+      "nutrition": {
+        "raw": {
+          "quantity": "1 large egg (50g)",
+          "protein": 6.3,
+          "fat": 5.3,
+          "carbs": 0.6,
+          "fiber": 0,
+          "calories": 77,
+          "calcium": 28
+        },
+        "cooked": {
+          "quantity": "1 large egg (boiled)",
+          "protein": 6.3,
+          "fat": 5.3,
+          "carbs": 0.6,
+          "fiber": 0,
+          "calories": 77,
+          "calcium": 28
+        }
+      },
+      "servingSize": "2-3 eggs",
+      "allowedSlots": [
+        "BREAKFAST",
+        "POST_WORKOUT"
+      ],
+      "prep": "Boil, scramble, or make omelettes with minimal oil",
+      "prepMins": 8,
+      "tags": [
+        "poultry",
+        "high_protein",
+        "versatile",
+        "budget_friendly"
+      ],
+      "constraints": {
+        "maxPerDay": 4
+      }
+    },
+    {
+      "id": "egg_white",
+      "name": "Egg Whites Only",
+      "type": "protein",
+      "diet": "nonvegetarian",
+      "category": "poultry",
+      "nutrition": {
+        "raw": {
+          "quantity": "1 large white (33g)",
+          "protein": 3.6,
+          "fat": 0.06,
+          "carbs": 0.7,
+          "fiber": 0,
+          "calories": 17,
+          "calcium": 2
+        },
+        "cooked": {
+          "quantity": "1 large white (boiled)",
+          "protein": 3.6,
+          "fat": 0.06,
+          "carbs": 0.7,
+          "fiber": 0,
+          "calories": 17,
+          "calcium": 2
+        }
+      },
+      "servingSize": "4-6 whites",
+      "allowedSlots": [
+        "BREAKFAST",
+        "POST_WORKOUT"
+      ],
+      "prep": "Boil or scramble with minimal oil",
+      "prepMins": 8,
+      "tags": [
+        "poultry",
+        "high_protein",
+        "low_fat",
+        "low_calorie"
+      ],
+      "constraints": {}
+    },
+    {
+      "id": "beef_lean",
+      "name": "Lean Beef (Sirloin, Tenderloin)",
+      "type": "protein",
+      "diet": "nonvegetarian",
+      "category": "red_meat",
+      "nutrition": {
+        "raw": {
+          "quantity": "100g",
+          "protein": 26.1,
+          "fat": 9.3,
+          "carbs": 0,
+          "fiber": 0,
+          "calories": 192,
+          "calcium": 13
+        },
+        "cooked": {
+          "quantity": "100g (grilled)",
+          "protein": 27.3,
+          "fat": 12.0,
+          "carbs": 0,
+          "fiber": 0,
+          "calories": 220,
+          "calcium": 14
+        }
+      },
+      "servingSize": "100-120g",
+      "allowedSlots": [
+        "LUNCH",
+        "EARLY_DINNER"
+      ],
+      "prep": "Grill, bake, or stir-fry with minimal oil",
+      "prepMins": 15,
+      "tags": [
+        "red_meat",
+        "high_protein",
+        "iron_rich",
+        "premium"
+      ],
+      "constraints": {
+        "maxPerDay": 150
+      }
+    }
+  ],
+  "vegetableItems": [
+    {
+      "id": "spinach",
+      "name": "Spinach",
+      "type": "vegetable",
+      "diet": "vegetarian",
+      "nutrition": {
+        "raw": {
+          "quantity": "100g",
+          "protein": 2.7,
+          "fat": 0.4,
+          "carbs": 3.6,
+          "fiber": 2.2,
+          "calories": 23,
+          "calcium": 99
+        },
+        "cooked": {
+          "quantity": "100g (boiled)",
+          "protein": 2.9,
+          "fat": 0.4,
+          "carbs": 3.7,
+          "fiber": 2.4,
+          "calories": 23,
+          "calcium": 136
+        }
+      },
+      "servingSize": "150-200g",
+      "allowedSlots": [
+        "BREAKFAST",
+        "LUNCH",
+        "EARLY_DINNER"
+      ],
+      "prep": "Boil lightly or saute with cumin and garlic",
+      "prepMins": 6,
+      "tags": [
+        "greens",
+        "low_calorie",
+        "iron_rich",
+        "versatile"
+      ],
+      "constraints": {}
+    },
+    {
+      "id": "broccoli",
+      "name": "Broccoli",
+      "type": "vegetable",
+      "diet": "vegetarian",
+      "nutrition": {
+        "raw": {
+          "quantity": "100g",
+          "protein": 2.8,
+          "fat": 0.4,
+          "carbs": 6.6,
+          "fiber": 2.4,
+          "calories": 34,
+          "calcium": 47
+        },
+        "cooked": {
+          "quantity": "100g (steamed)",
+          "protein": 3.7,
+          "fat": 0.5,
+          "carbs": 7.2,
+          "fiber": 2.6,
+          "calories": 35,
+          "calcium": 66
+        }
+      },
+      "servingSize": "150-200g",
+      "allowedSlots": [
+        "BREAKFAST",
+        "LUNCH",
+        "EARLY_DINNER"
+      ],
+      "prep": "Steam or stir-fry with minimal oil",
+      "prepMins": 8,
+      "tags": [
+        "cruciferous",
+        "low_calorie",
+        "anti_cancer"
+      ],
+      "constraints": {}
+    },
+    {
+      "id": "cauliflower",
+      "name": "Cauliflower",
+      "type": "vegetable",
+      "diet": "vegetarian",
+      "nutrition": {
+        "raw": {
+          "quantity": "100g",
+          "protein": 1.9,
+          "fat": 0.3,
+          "carbs": 4.9,
+          "fiber": 2.4,
+          "calories": 25,
+          "calcium": 22
+        },
+        "cooked": {
+          "quantity": "100g (boiled)",
+          "protein": 2.0,
+          "fat": 0.4,
+          "carbs": 5.0,
+          "fiber": 2.5,
+          "calories": 23,
+          "calcium": 22
+        }
+      },
+      "servingSize": "200-250g",
+      "allowedSlots": [
+        "BREAKFAST",
+        "LUNCH",
+        "EARLY_DINNER"
+      ],
+      "prep": "Steam or saute with jeera and turmeric",
+      "prepMins": 8,
+      "tags": [
+        "cruciferous",
+        "low_carb",
+        "keto_friendly"
+      ],
+      "constraints": {}
+    }
+  ],
+  "tags": {
+    "high_protein": "Items with >15g protein per 100g",
+    "low_calorie": "Items with <100 cal per 100g",
+    "low_carb": "Items with <10g carbs per 100g",
+    "high_fiber": "Items with >5g fiber per 100g",
+    "vegetarian": "No meat or seafood",
+    "budget_friendly": "Affordable and filling",
+    "quick_cook": "Prep time <10 mins"
+  }
+}

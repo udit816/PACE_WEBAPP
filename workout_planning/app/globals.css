@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+:root {
+  --background: #0f1419;
+  --foreground: #e9f0f4;
+  --muted: #8aa2b2;
+  --accent: #3df4b2;
+  --accent-2: #6d7cff;
+  --panel: #141c22;
+  --border: rgba(255, 255, 255, 0.08);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: radial-gradient(circle at 10% 20%, rgba(61, 244, 178, 0.12), transparent 40%),
+    radial-gradient(circle at 90% 10%, rgba(109, 124, 255, 0.15), transparent 45%),
+    #0f1419;
+  color: var(--foreground);
+  font-family: var(--font-body), system-ui, sans-serif;
+  min-height: 100vh;
+}
+
+.font-display {
+  font-family: var(--font-display), system-ui, sans-serif;
+}
+
+.panel {
+  background: linear-gradient(160deg, rgba(20, 28, 34, 0.95), rgba(12, 16, 20, 0.98));
+  border: 1px solid var(--border);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+}
+
+.chip {
+  border: 1px solid var(--border);
+  background: rgba(20, 28, 34, 0.7);
+}
+
+.glow {
+  box-shadow: 0 0 0 1px rgba(61, 244, 178, 0.2), 0 0 30px rgba(61, 244, 178, 0.15);
+}
+
+.fade-in {
+  animation: fade-in 520ms ease-out;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
